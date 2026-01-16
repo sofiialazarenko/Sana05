@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Sana05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{398377EB-7ED5-4017-88A2-548F48092B12}|Vehicle\\Task.csproj|e:\\motorcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{398377EB-7ED5-4017-88A2-548F48092B12}|Vehicle\\Vehicle.csproj|e:\\sana05\\vehicle\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{398377EB-7ED5-4017-88A2-548F48092B12}|Vehicle\\Vehicle.csproj|solutionrelative:vehicle\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{398377EB-7ED5-4017-88A2-548F48092B12}|Vehicle\\Task.csproj|e:\\sana05\\vehicle\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{398377EB-7ED5-4017-88A2-548F48092B12}|Vehicle\\Task.csproj|solutionrelative:vehicle\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{398377EB-7ED5-4017-88A2-548F48092B12}|Vehicle\\Vehicle.csproj|e:\\sana05\\vehicle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{398377EB-7ED5-4017-88A2-548F48092B12}|Vehicle\\Vehicle.csproj|solutionrelative:vehicle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{398377EB-7ED5-4017-88A2-548F48092B12}|Vehicle\\Vehicle.csproj|e:\\sana05\\vehicle\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{398377EB-7ED5-4017-88A2-548F48092B12}|Vehicle\\Vehicle.csproj|solutionrelative:vehicle\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{398377EB-7ED5-4017-88A2-548F48092B12}|Vehicle\\Task.csproj|e:\\sana05\\vehicle\\task.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{398377EB-7ED5-4017-88A2-548F48092B12}|Vehicle\\Task.csproj|solutionrelative:vehicle\\task.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Task.csproj",
+              "DocumentMoniker": "E:\\Sana05\\Vehicle\\Task.csproj",
+              "RelativeDocumentMoniker": "Vehicle\\Task.csproj",
+              "ToolTip": "E:\\Sana05\\Vehicle\\Task.csproj*",
+              "RelativeToolTip": "Vehicle\\Task.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-16T20:37:06.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Motorcycle.cs",
+              "DocumentMoniker": "E:\\Motorcycle.cs",
+              "RelativeDocumentMoniker": "..\\Motorcycle.cs",
+              "ToolTip": "E:\\Motorcycle.cs",
+              "RelativeToolTip": "..\\Motorcycle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T20:38:56.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Truck.cs",
+              "DocumentMoniker": "E:\\Sana05\\Vehicle\\Truck.cs",
+              "RelativeDocumentMoniker": "Vehicle\\Truck.cs",
+              "ToolTip": "E:\\Sana05\\Vehicle\\Truck.cs",
+              "RelativeToolTip": "Vehicle\\Truck.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T20:38:00.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Car.cs",
+              "DocumentMoniker": "E:\\Sana05\\Vehicle\\Car.cs",
+              "RelativeDocumentMoniker": "Vehicle\\Car.cs",
+              "ToolTip": "E:\\Sana05\\Vehicle\\Car.cs",
+              "RelativeToolTip": "Vehicle\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T20:36:46.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "E:\\Sana05\\Vehicle\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Vehicle\\Vehicle.cs",
+              "ToolTip": "E:\\Sana05\\Vehicle\\Vehicle.cs",
+              "RelativeToolTip": "Vehicle\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T20:36:01.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Sana05\\Vehicle\\Program.cs",
+              "RelativeDocumentMoniker": "Vehicle\\Program.cs",
+              "ToolTip": "E:\\Sana05\\Vehicle\\Program.cs",
+              "RelativeToolTip": "Vehicle\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T20:28:37.207Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
